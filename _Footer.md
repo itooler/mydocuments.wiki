@@ -1,0 +1,1 @@
+点击 Wiki 页面底部的 Add a custom footer 按钮，进入新建页脚页面，如图所示：
