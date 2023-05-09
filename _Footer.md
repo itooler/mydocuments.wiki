@@ -1,1 +1,1 @@
-点击 Wiki 页面底部的 Add a custom footer 按钮，进入新建页脚页面，如图所示：
+[Installation](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet) - [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ) - [API Reference](http://onevcat.github.io/Kingfisher/)
